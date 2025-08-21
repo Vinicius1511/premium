@@ -19,15 +19,15 @@ export default function PartnersSection() {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">NOSSOS PARCEIROS</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">GRANDES EMPRESAS CONFIAM NA PREMIUM SERVIÇOS</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Trabalhamos com as principais seguradoras do mercado para oferecer o melhor atendimento
+          Empresas de referência já escolheram a Premium Serviços pela qualidade e confiança no atendimento.
           </p>
         </div>
 
         <div className="relative">
           <div className="overflow-hidden">
-            <div className="animate-scroll-horizontal flex gap-12 items-center">
+            <div className="animate-scroll-horizontal-fast md:animate-scroll-horizontal flex gap-12 items-center">
               {duplicatedPartners.map((partner, index) => (
                 <div key={`${partner.name}-${index}`} className="flex-shrink-0 flex items-center justify-center">
                   <Image
@@ -35,7 +35,7 @@ export default function PartnersSection() {
                     alt={`Logo ${partner.name}`}
                     width={160}
                     height={60}
-                    className="max-w-[160px] max-h-[60px] object-contain filter grayscale hover:grayscale-0 transition-all duration-300"
+                    className="max-w-[160px] max-h-[60px] object-contain transition-all duration-300"
                   />
                 </div>
               ))}

@@ -1,4 +1,4 @@
-import { MapPin, Clock, Shield, Zap, Phone } from "lucide-react"
+import { MapPin, Clock, Shield, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 
@@ -14,8 +14,11 @@ export default function HeroSection() {
           <div className="text-center lg:text-left">
             {/* Badge */}
             <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">
-              <Zap className="h-4 w-4" />
-              Atendimento 24h • Emergências
+              <div className="relative">
+                <div className="h-2 w-2 bg-green-500 rounded-full"></div>
+                <div className="absolute top-0 left-0 h-2 w-2 bg-green-500 rounded-full animate-ping"></div>
+              </div>
+              Online 24h
             </div>
 
             {/* Main Headline - Enhanced with better spacing and emphasis */}
@@ -126,7 +129,7 @@ export default function HeroSection() {
 
             {/* Floating Elements */}
             <div className="absolute -top-4 -right-4 bg-accent text-accent-foreground px-4 py-2 rounded-full text-sm font-bold shadow-lg">
-              Emergência 24h
+              + de 25 Anos no Mercado
             </div>
             <div className="absolute -bottom-4 -left-4 bg-primary text-primary-foreground px-4 py-2 rounded-full text-sm font-bold shadow-lg">
               Orçamento Grátis

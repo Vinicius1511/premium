@@ -1,8 +1,7 @@
 "use client"
 
 import Image from "next/image"
-import { Phone, MapPin, Menu, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { Menu, X } from "lucide-react"
 import { useState } from "react"
 
 export default function Header() {
@@ -23,30 +22,67 @@ export default function Header() {
   return (
     <header className="bg-white shadow-lg border-b border-border sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          {/* Logo Centralizada */}
-          <div className="flex items-center justify-between w-full md:w-auto">
-            <button
-              onClick={toggleMenu}
-              className="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
-              aria-label="Menu"
-            >
-              {isMenuOpen ? <X className="h-6 w-6 text-gray-600" /> : <Menu className="h-6 w-6 text-gray-600" />}
-            </button>
-
-            <div className="flex items-center justify-center flex-1 md:justify-start">
-              <Image
-                src="/images/premium-logo-full-white.png"
-                alt="Premium Serviços"
-                width={200}
-                height={60}
-                className="h-12 w-auto md:h-14"
-              />
-            </div>
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center">
+            <Image
+              src="/images/premium-logo-full-white.png"
+              alt="Premium Serviços"
+              width={200}
+              height={60}
+              className="h-12 w-auto md:h-14"
+            />
           </div>
 
+          <nav className="hidden lg:flex items-center gap-8">
+            <button
+              onClick={() => scrollToSection("hero")}
+              className="relative text-gray-700 hover:text-blue-600 font-medium transition-all duration-300 py-2 group"
+            >
+              Início
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+            <button
+              onClick={() => scrollToSection("why-choose")}
+              className="relative text-gray-700 hover:text-blue-600 font-medium transition-all duration-300 py-2 group"
+            >
+              Por que escolher
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+            <button
+              onClick={() => scrollToSection("services")}
+              className="relative text-gray-700 hover:text-blue-600 font-medium transition-all duration-300 py-2 group"
+            >
+              Nossos Serviços
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+            <button
+              onClick={() => scrollToSection("about")}
+              className="relative text-gray-700 hover:text-blue-600 font-medium transition-all duration-300 py-2 group"
+            >
+              Sobre Nós
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+            <button
+              onClick={() => scrollToSection("testimonials")}
+              className="relative text-gray-700 hover:text-blue-600 font-medium transition-all duration-300 py-2 group"
+            >
+              Depoimentos
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+          </nav>
+
+          <button
+            onClick={toggleMenu}
+            className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+            aria-label="Menu"
+          >
+            {isMenuOpen ? <X className="h-6 w-6 text-gray-600" /> : <Menu className="h-6 w-6 text-gray-600" />}
+          </button>
+
+          {/* Mobile Menu */}
           {isMenuOpen && (
-            <div className="absolute top-full left-0 right-0 bg-white shadow-lg border-t border-gray-200 md:hidden">
+            <div className="absolute top-full left-0 right-0 bg-white shadow-lg border-t border-gray-200 lg:hidden">
               <nav className="py-4">
                 <ul className="space-y-2">
                   <li>
@@ -89,35 +125,10 @@ export default function Header() {
                       Depoimentos
                     </button>
                   </li>
-                  <li className="px-6 py-2">
-                    <Button
-                      asChild
-                      size="sm"
-                      className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold"
-                    >
-                      <a href="tel:+5517981070175">Ligar Agora</a>
-                    </Button>
-                  </li>
                 </ul>
               </nav>
             </div>
           )}
-
-          <div className="hidden md:flex items-center gap-6">
-            <div className="flex items-center gap-4 text-sm">
-              <div className="flex items-center gap-2 text-muted-foreground">
-                <MapPin className="h-4 w-4 text-primary" />
-                <span>São José do Rio Preto • Mirassol</span>
-              </div>
-              <div className="flex items-center gap-2 text-foreground font-medium">
-                <Phone className="h-4 w-4 text-primary" />
-                <span>(17) 98107-0175</span>
-              </div>
-            </div>
-            <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold">
-              <a href="tel:+5517981070175">Ligar Agora</a>
-            </Button>
-          </div>
         </div>
       </div>
     </header>

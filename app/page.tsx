@@ -1,11 +1,12 @@
 import Header from "@/components/header"
-import HeroSection from "@/components/hero-section"
+import HeroSection from "@/components/hero-section-opcao1"
 import WhyChooseSection from "@/components/why-choose-section"
 import ServicesSection from "@/components/services-section"
 import AboutSection from "@/components/about-section"
 import PartnersSection from "@/components/partners-section"
 import TestimonialsSection from "@/components/testimonials-section"
 import Footer from "@/components/footer"
+import FloatingButton from "@/components/floating-button"
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <PartnersSection />
       <TestimonialsSection />
       <Footer />
+      <FloatingButton/>
     </main>
   )
 }

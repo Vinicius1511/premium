@@ -148,7 +148,7 @@
   animation: none;
 }
 
-/* Corrigindo animação horizontal para ser verdadeiramente contínua */
+/* Corrigindo animações para fluxo contínuo sem reset */
 @keyframes scroll-horizontal {
   0% {
     transform: translateX(0);
@@ -159,5 +159,19 @@
 }
 
 .animate-scroll-horizontal {
-  animation: scroll-horizontal 15s linear infinite;
+  animation: scroll-horizontal 25s linear infinite;
+}
+
+/* Adicionando animação mais rápida para mobile */
+@keyframes scroll-horizontal-fast {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-horizontal-fast {
+  animation: scroll-horizontal-fast 15s linear infinite;
 }

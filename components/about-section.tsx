@@ -16,7 +16,7 @@ export default function AboutSection() {
             <div className="prose prose-lg">
               <p className="text-gray-700 leading-relaxed">
                 Nossa trajetória começou em <strong>1998</strong> no mercado segurador com vistorias automotivas. Em{" "}
-                <strong>2006</strong>, expandimos para assistência 24 horas, iniciando de forma exclusiva e evoluindo
+                <strong>2006</strong>, iniciando de forma exclusiva e evoluindo
                 rapidamente para atender todas as seguradoras do mercado.
               </p>
               <p className="text-gray-700 leading-relaxed">
@@ -33,11 +33,12 @@ export default function AboutSection() {
                 <div className="text-2xl font-bold text-gray-900">+25</div>
                 <div className="text-sm text-gray-600">Anos</div>
               </div>
+               {/* Stats 
               <div className="text-center p-4 bg-white rounded-lg shadow-sm">
                 <Award className="w-8 h-8 text-green-600 mx-auto mb-2" />
                 <div className="text-2xl font-bold text-gray-900">24h</div>
                 <div className="text-sm text-gray-600">Atendimento</div>
-              </div>
+              </div>*/}
               <div className="text-center p-4 bg-white rounded-lg shadow-sm">
                 <Wrench className="w-8 h-8 text-orange-600 mx-auto mb-2" />
                 <div className="text-2xl font-bold text-gray-900">7</div>
