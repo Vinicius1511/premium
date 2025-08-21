@@ -18,7 +18,7 @@ export default function HeroSection() {
                 <div className="h-2 w-2 bg-green-500 rounded-full"></div>
                 <div className="absolute top-0 left-0 h-2 w-2 bg-green-500 rounded-full animate-ping"></div>
               </div>
-              Online 24h
+              Online Agora
             </div>
 
             {/* Main Headline - Enhanced with better spacing and emphasis */}
