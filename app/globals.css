@@ -175,3 +175,16 @@
 .animate-scroll-horizontal-fast {
   animation: scroll-horizontal-fast 15s linear infinite;
 }
+
+@layer utilities {
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee var(--marquee-duration, 30s) linear infinite;
+  }
+  .pause-on-hover:hover {
+    animation-play-state: paused;
+  }
+}

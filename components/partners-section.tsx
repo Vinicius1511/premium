@@ -13,23 +13,24 @@ export default function PartnersSection() {
     { name: "Bradesco Seguros", logo: "/images/partners/bradesco.png" },
   ]
 
-  const duplicatedPartners = [...partners, ...partners]
-
   return (
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">GRANDES EMPRESAS CONFIAM NA PREMIUM SERVIÇOS</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            GRANDES EMPRESAS CONFIAM NA PREMIUM SERVIÇOS
+          </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          Empresas de referência já escolheram a Premium Serviços pela qualidade e confiança no atendimento.
+            Empresas de referência já escolheram a Premium Serviços pela qualidade e confiança no atendimento.
           </p>
         </div>
 
         <div className="relative">
           <div className="overflow-hidden">
-            <div className="animate-scroll-horizontal-fast md:animate-scroll-horizontal flex gap-12 items-center">
-              {duplicatedPartners.map((partner, index) => (
-                <div key={`${partner.name}-${index}`} className="flex-shrink-0 flex items-center justify-center">
+            <div className="flex w-max gap-12 items-center animate-marquee pause-on-hover will-change-transform transform-gpu motion-reduce:animate-none [--marquee-duration:32s] md:[--marquee-duration:45s]">
+              {/* 1ª cópia */}
+              {partners.map((partner) => (
+                <div key={`a-${partner.name}`} className="flex-shrink-0 flex items-center justify-center">
                   <Image
                     src={partner.logo || "/placeholder.svg"}
                     alt={`Logo ${partner.name}`}
@@ -39,9 +40,23 @@ export default function PartnersSection() {
                   />
                 </div>
               ))}
+
+              {/* 2ª cópia (idêntica) */}
+              {partners.map((partner) => (
+                <div key={`b-${partner.name}`} aria-hidden className="flex-shrink-0 flex items-center justify-center">
+                  <Image
+                    src={partner.logo || "/placeholder.svg"}
+                    alt=""
+                    width={160}
+                    height={60}
+                    className="max-w-[160px] max-h-[60px] object-contain transition-all duration-300"
+                  />
+                </div>
+              ))}
             </div>
           </div>
 
+          {/* Gradientes laterais */}
           <div className="absolute top-0 left-0 bottom-0 w-20 bg-gradient-to-r from-white to-transparent pointer-events-none z-10"></div>
           <div className="absolute top-0 right-0 bottom-0 w-20 bg-gradient-to-l from-white to-transparent pointer-events-none z-10"></div>
         </div>
