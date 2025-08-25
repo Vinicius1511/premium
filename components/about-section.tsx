@@ -55,9 +55,9 @@ export default function AboutSection() {
           {/* Founders Photo */}
           <div className="text-center">
             <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <div className="w-full h-80 bg-gray-200 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
+              <div className="w-full h-135 bg-gray-200 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
                 <img
-                  src="/placeholder.svg?height=320&width=400"
+                  src="/iamgem.png"
                   alt="Fundadores da Premium Serviços"
                   className="w-full h-full object-cover"
                 />
