@@ -137,10 +137,12 @@ export default function HeroSectionOpcao2() {
           </div>
         </div>
       </div>
+{/* Elementos Decorativos */}
+<div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+  <div className="absolute -top-32 -right-32 w-64 h-64 bg-blue-100 rounded-full opacity-50"></div>
+  <div className="absolute -bottom-24 -left-24 w-48 h-48 bg-green-100 rounded-full opacity-50"></div>
+</div>
 
-      {/* Elementos Decorativos */}
-      <div className="absolute top-0 right-0 w-64 h-64 bg-blue-100 rounded-full -translate-y-32 translate-x-32 opacity-50"></div>
-      <div className="absolute bottom-0 left-0 w-48 h-48 bg-green-100 rounded-full translate-y-24 -translate-x-24 opacity-50"></div>
     </section>
   )
 }
