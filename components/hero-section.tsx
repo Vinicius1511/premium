@@ -117,8 +117,8 @@ export default function HeroSection() {
               {/* Trust Indicators */}
               <div className="grid grid-cols-2 gap-3">
                 <Card className="p-3 text-center bg-white/90 backdrop-blur-sm">
-                  <div className="text-2xl font-bold text-primary">24h</div>
-                  <div className="text-xs text-muted-foreground leading-tight">Atendimento</div>
+                  <div className="text-2xl font-bold text-primary">Suporte</div>
+                  <div className="text-xs text-muted-foreground leading-tight">Humanizado</div>
                 </Card>
                 <Card className="p-3 text-center bg-white/90 backdrop-blur-sm">
                   <div className="text-2xl font-bold text-accent">100%</div>
