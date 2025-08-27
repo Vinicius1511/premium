@@ -41,20 +41,35 @@ export default function HeroSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-8">
-              <div className="flex items-center gap-2">
-                <Shield className="h-4 w-4 text-primary" />
-                <span className="text-sm font-medium text-foreground">GARANTIA DE SERVIÇO</span>
+            <div className="grid grid-cols-3 gap-2 mb-8 max-w-md mx-auto lg:mx-0">
+              <div className="flex flex-col items-center gap-2 bg-white p-3 rounded-lg shadow-sm border border-gray-100">
+                <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                  <Shield className="w-4 h-4 text-green-600" />
+                </div>
+                <div className="text-center">
+                  <div className="text-sm font-semibold text-gray-900">Garantia</div>
+                  <div className="text-xs text-gray-600">de Serviço</div>
+                </div>
               </div>
 
-              <div className="flex items-center gap-2">
-                <Clock className="h-4 w-4 text-accent" />
-                <span className="text-sm font-medium text-foreground">ORÇAMENTO RÁPIDO</span>
+              <div className="flex flex-col items-center gap-2 bg-white p-3 rounded-lg shadow-sm border border-gray-100">
+                <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                  <MapPin className="w-4 h-4 text-blue-600" />
+                </div>
+                <div className="text-center">
+                  <div className="text-sm font-semibold text-gray-900">Próximo</div>
+                  <div className="text-xs text-gray-600">de Você</div>
+                </div>
               </div>
 
-              <div className="flex items-center gap-2">
-                <MapPin className="h-4 w-4 text-primary" />
-                <span className="text-sm font-medium text-foreground">PRÓXIMO DE VOCÊ</span>
+              <div className="flex flex-col items-center gap-2 bg-white p-3 rounded-lg shadow-sm border border-gray-100">
+                <div className="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+                  <Clock className="w-4 h-4 text-orange-600" />
+                </div>
+                <div className="text-center">
+                  <div className="text-sm font-semibold text-gray-900">Orçamento</div>
+                  <div className="text-xs text-gray-600">Rápido</div>
+                </div>
               </div>
             </div>
 

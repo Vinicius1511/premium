@@ -1,5 +1,6 @@
-import { Zap, Wrench, Wind, Key, Refrigerator, Bug, Hammer, Phone } from "lucide-react"
+import { Zap, Wrench, Wind, Key, Refrigerator, Bug, Hammer, Phone, SaveOff, CameraIcon } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import path from "path"
 
 export default function ServicesSection() {
   const services = [
@@ -45,7 +46,7 @@ export default function ServicesSection() {
       icon: Key,
       color: "text-amber-600",
       bgColor: "bg-amber-50",
-      services: ["Instalação e manutenção de fechaduras digitais", "Troca e reparo de fechaduras tradicionais"],
+      services: ["Instalação de fechaduras digitais", "Troca e reparo de fechaduras tradicionais"],
     },
     {
       category: "ELETRODOMÉSTICOS",
@@ -73,6 +74,13 @@ export default function ServicesSection() {
       color: "text-orange-600",
       bgColor: "bg-orange-50",
       services: ["Reparos em móveis", "Projetos sob medida"],
+    },
+    {
+      category: "SEGURANÇA",
+      icon: CameraIcon,
+      color: "text-orange-600",
+      bgColor: "bg-orange-50",
+      services: ["Instalação de câmeras de segurança", "Instalação de cerca elétrica"],
     },
   ]
 

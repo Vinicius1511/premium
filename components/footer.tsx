@@ -18,7 +18,7 @@ export default function Footer() {
             />
             <div className="space-y-2 text-gray-300">
               <p className="text-sm">
-                <strong>CNPJ:</strong> 12.345.678/0001-90
+                <strong>CNPJ:</strong> 22.263.060/0001-30
               </p>
               <p className="text-sm">Prestação de serviços elétricos, hidráulicos e assistência técnica</p>
             </div>
