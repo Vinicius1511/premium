@@ -27,6 +27,7 @@ export default function ServicesSection() {
         "Caixa d'água – reparo e limpeza",
         "Caixa de gordura – limpeza e manutenção",
         "Calhas e telhados – reparo e manutenção",
+        "desentupimento a hidrojateamento",
       ],
     },
     {
