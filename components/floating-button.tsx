@@ -3,7 +3,7 @@
 export default function FloatingButton() {
   const handleWhatsAppClick = () => {
     window.open(
-      "https://wa.me/5517981070175?text=Ol%C3%A1%2C%20vim%20pelo%20Google%2C%20preciso%20de%20um%20eletricista.",
+      "https://wa.me/5517981070175?text=Olá,%20vim%20pelo%20Google,%20tenho%20interesse%20nos%20serviços%20da%20Premium.",
       "_blank",
     )
   }

@@ -61,7 +61,7 @@ export default function Footer() {
                 Políticas de Privacidade
               </Link>
               <a
-                href="https://wa.me/5517981070175?text=Ol%C3%A1%2C%20vim%20pelo%20Google%2C%20preciso%20de%20um%20eletricista."
+                href="https://wa.me/5517981070175?text=Olá,%20vim%20pelo%20Google,%20tenho%20interesse%20nos%20serviços%20da%20Premium"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block text-gray-300 hover:text-white transition-colors text-sm"
